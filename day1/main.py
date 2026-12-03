@@ -33,7 +33,6 @@ def create_dict(lines):
 def find_biggest_value(_):
     values = []
     values = [k for k, v in _.items() if v == min(_.values())]
-    print("-", values)
     return values
 
 
